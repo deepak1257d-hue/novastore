@@ -1,0 +1,13 @@
+
+{
+  "name": "aegis-vulnerable-store",
+  "version": "1.0.0",
+  "description": "Local vulnerable e-commerce application for authorized AEGIS security testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
